@@ -1,10 +1,10 @@
 name: Publish pictures
 
-# Copies the pictures that belong to this site from the public repository sesoroush/ditoman and publishes them.
+# Copies the pictures and the new report PDFs that belong to this site from the public repository sesoroush/ditoman and publishes them.
 # Nothing new: nothing is published. A run that would drop a live picture stops with an error and the site stays as it is.
 on:
   schedule:
-    - cron: "37 */2 * * *"
+    - cron: "7,37 * * * *"
   push:
     branches: [main]
   workflow_dispatch:
